@@ -1,2 +1,2 @@
-# miprimerrepo
+# miPrimerRepo
 Mi primer repositorio para practicar
